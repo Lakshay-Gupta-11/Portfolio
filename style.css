@@ -243,14 +243,13 @@ h1 .line:nth-child(2) span { animation-delay: .4s; }
 .skill:hover .skill-head i { transform: scale(1.2) rotate(-6deg); }
 .skill h3 { font-family: var(--display); font-size: 1.3rem; line-height: 1.2; }
 .skill .level { font-size: .9rem; color: rgba(255, 255, 255, .65); }
-.meter { display: flex; align-items: center; gap: 14px; }
+.meter { display: flex; text-align:center; gap: 14px; }
 .track { flex: 1; height: 9px; background: rgba(255, 255, 255, .14); border-radius: 9px; overflow: hidden; }
 .fill {
   height: 100%; width: var(--w); border-radius: 9px;
   background: linear-gradient(90deg, var(--turquoise), var(--marigold));
   transform-origin: left; animation: grow 1.5s var(--ease) .3s backwards;
 }
-.pct { font-family: var(--display); font-weight: 700; min-width: 3ch; text-align: right; }
 
 /* ============ ASSIGNMENTS ============ */
 .assign-grid {
